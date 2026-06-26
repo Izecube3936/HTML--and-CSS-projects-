@@ -1,0 +1,92 @@
+
+<!--Innehåller: 
+*responsivitet
+*rubriker
+*semantiska element såsom main, section, bilder, figure och figcaption
+*länkar
+*listor
+*taggarna em, strong och i samt motivering till varför dessa används
+*Formulär
+  
+ -->
+
+<!DOCTYPE html>	<!-- Doctypen visar att det är HTML5-versionen som gäller -->
+<html lang="en"> 
+<head>t
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsiv webbsida -->
+    <title>Cats</title> <!-- Visas i webbläsarfönstret -->
+</head>
+    <body>
+      <main>	<!-- Denna tag anger sidans huvudsakliga innehåll och ska vara unikt -->
+      <h1>CatPhotoApp</h1>	<!-- Största rubiknivån eftersom det är en huvudrubrik -->
+      <section> <!-- semantiskt element som delar in sidan i ett avsnitt -->
+        <h2>Cat Photos</h2>
+        
+        <p>See more <a target="_blank" href="https://freecatphotoapp.com">cat photos</a> in our gallery.</p>
+        <a href="https://freecatphotoapp.com"><img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/relaxing-cat.jpg" alt="A cute orange cat lying on its back."></a>
+ <!-- Länken med text på rad 14 öppnar en ny webbsida som innehåller två bilder på katter. 
+ Samma webbsida kan också nås genom att klicka på bilden på katten. Bildlänken till den ena 
+ kattbilden finns på rad 15, medan länken till den andra katten finns på rad 34.--> 
+      
+	  </section>	<!--Det första avsnittet upphör här --> 
+      <section>	<!--Ett nytt avsnitt med rubrik kommer här som bl.a. innehåller en lista, behållare 
+för bildelement och bildrubrik samt en bild på lasagne -->
+	  
+	
+        <h2>Cat Lists</h2>
+        <h3>Things cats love:</h3>
+        <ul>	<!-- En s.k. osorterad lista = punktlista -->
+          <li>cat nip</li>
+          <li>laser pointers</li>
+          <li>lasagna</li>
+        </ul>
+        <figure>	<!-- Behållare för bildelement -->
+          <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/lasagna.jpg" alt="A slice of lasagna on a plate.">
+		  <!--Alternativ text för bilden för användare som inte kan se bilden-->
+          <figcaption>Cats <em>love</em> lasagna.</figcaption>  <!-- "Figcaption" är en behållare för bildrubrik. Ordet "love"
+		  är betonat. Om man har program för talsyntes kommer ordet förmoligen att uttalas starkare.-->
+        </figure>
+        <h3>Top 3 things cats hate:</h3>
+        <ol> <!--sorterad lista i form av siffror-->
+          <li>flea treatment</li>
+          <li>thunder</li>
+          <li>other cats</li>
+        </ol>
+        <figure>
+          <img src="https://cdn.freecodecamp.org/curriculum/cat-photo-app/cats.jpg" alt="Five cats looking around a field.">
+          <figcaption>Cats <strong>hate</strong> other cats. <!--Fet stil anger att något är starkt betonat-->
+		  Did you know the Latin name for cat is <i><span lang="la">  Felis catus? </span></i></figcaption>  
+		  <!--Byter tillfälligt språk så att ordet uttalas på rätt sätt för webb- och skärmläsare. Det hjälper också sökmotorer
+		  och översättningsverktyg att ange rätt språk. Skälet till att taggen <i> används är att det är ett annat språk.-->
+        </figure>
+      </section>	<!--Här avslutas det andra avsnittet -->
+	  
+      <section>
+        <h2>Cat Form</h2>
+        <form action="https://freecatphotoapp.com/submit-cat-photo">  <!--När man klickar på Skicka-knappen sänds formulärdatan hit-->
+          <fieldset>   <!--Elementet används för att gruppera data som hör ihop-->
+            <legend>Is your cat an indoor or outdoor cat?</legend>   <!--Behållare för formulärets rubrik-->
+            <label><input id="indoor" type="radio" name="indoor-outdoor" value="indoor" checked> Indoor</label>
+            <label><input id="outdoor" type="radio" name="indoor-outdoor" value="outdoor"> Outdoor</label>
+<!--Radioknappar där man kan ange ett val. Attributet "id" är unikt och får inte förekomma mer än 
+en gång. Attributet "value" är den data (text) som sänds när man klickat på Skicka-knappen, medan
+attributet "id" används för att hålla reda på vilket element det handlar om. "Checked" betyder att 
+detta val är ikryssat från början-->
+          </fieldset>
+          <fieldset>	<!--Nu är det är ny typ av data -->
+            <legend>What's your cat's personality?</legend>
+            <input id="loving" type="checkbox" name="personality" value="loving" checked> <label for="loving">Loving</label>
+            <input id="lazy" type="checkbox" name="personality" value="lazy"> <label for="lazy">Lazy</label>
+            <input id="energetic" type="checkbox" name="personality" value="energetic"> <label for="energetic">Energetic</label>
+			<!-- Tre olika checkbox-knappar. 1-3 val kan göras-->
+          </fieldset>
+          <input type="text" name="catphotourl" placeholder="cat photo URL" required>   <!--placeholder som talar om att URL:n ska vara här-->
+		  <!--Här kan man ange URL:n till en kattbild. Attributet "required" betyder att URL till kattbilden
+		  måste anges, annars kan man inte skicka på Skicka-knappen.-->
+          <button type="submit">Submit</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
